@@ -11,4 +11,6 @@ public class Productos {
     String Nombre;
     int Precio;
     int PrecioTotal;
+    
+   public void  cosultarStock(){}
 }
